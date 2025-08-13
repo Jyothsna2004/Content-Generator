@@ -29,8 +29,6 @@ from PIL import Image
 app = Flask(__name__)
 
 # API Keys
-HF_TOKEN = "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"  # Hugging Face token
-OPENAI_KEY = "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"  # OpenAI API key (optional)
 
 # Login to Hugging Face
 login(token=HF_TOKEN)
